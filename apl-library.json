@@ -1,0 +1,20 @@
+{
+  "name": "glovebox_hosts",
+  "package": "glovebox-hosts",
+  "version": "1.0.0",
+  "title": "مكتبة glovebox_hosts — مكتبة glovebox_hosts للغة APL للغة APL",
+  "description": "مكتبة glovebox_hosts للغة APL. كلمات عربية للغة APL تلف حزمة glovebox_hosts.",
+  "entry": "glovebox_hosts_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "glovebox-hosts"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "glovebox_hosts"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-glovebox_hosts"
+}
